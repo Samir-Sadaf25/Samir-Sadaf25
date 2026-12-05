@@ -129,7 +129,8 @@ I'm currently interning at **DevSkill**, where I contribute to **Biddakool**, a 
       <img src="https://img.shields.io/badge/GitFlow-26334B?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="GitFlow" />
       <img src="https://img.shields.io/badge/Postman-CC4B18?style=for-the-badge&amp;logo=postman&amp;logoColor=white" alt="Postman" />
       <br/>
-      <sub>SOLID design fundamentals · CQRS with Cortex.Mediator</sub>
+      <img src="https://img.shields.io/badge/SOLID_Design_Fundamentals-17686F?style=for-the-badge" alt="SOLID design fundamentals" />
+      <img src="https://img.shields.io/badge/CQRS_with_Cortex.Mediator-4B3F8C?style=for-the-badge" alt="CQRS with Cortex.Mediator" />
     </td>
   </tr>
   <tr>
@@ -173,8 +174,12 @@ I’ve started studying agentic engineering with Learn With Hasin Hayder through
 
 ## 📊 GitHub activity
 
-| Public repositories | Contributions in the last 12 months |
-| :--- | :--- |
-| **50** | **376** |
+<p align="center">
+  <a href="https://github.com/Samir-Sadaf25">
+    <img src="./assets/github-stats.svg" alt="GitHub stats as of December 5, 2026. 50 public repositories and 377 contributions in the past year." />
+  </a>
+</p>
 
-Public GitHub figures as of December 5, 2026. [Browse repositories](https://github.com/Samir-Sadaf25?tab=repositories) · [View live contribution activity](https://github.com/Samir-Sadaf25)
+Snapshot as of December 5, 2026. Card rendered with [GHStats](https://ghstats.dev/#try).
+
+[Browse repositories](https://github.com/Samir-Sadaf25?tab=repositories) · [View live contribution activity](https://github.com/Samir-Sadaf25)
