@@ -1,70 +1,182 @@
-# Samir Sadaf
+<div align="center">
 
-**C# and ASP.NET Core developer**  
-DevSkill intern contributing to Biddakool, a SaaS platform for school and college management.
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:17686F,100:4B3F8C&height=190&section=header&text=Samir%20Sadaf&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=C%23%20%26%20ASP.NET%20Core%20Developer&descSize=20&descAlignY=60" alt="Samir Sadaf banner" />
 
-I'm a self-taught developer with a business background. I started with C and C++ problem solving in 2023, then built web applications with React and .NET.
+<a href="https://github.com/Samir-Sadaf25/MaleFashion-ecommerce"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=17686F&center=true&vCenter=true&width=620&lines=DevSkill+intern+on+Biddakool+(School+%26+College+SaaS);Clean+Architecture+%C2%B7+CQRS+%C2%B7+EF+Core;Self-taught+developer+with+a+business+background" alt="Typing intro" /></a>
 
-[Explore my projects](#featured-projects) · [Connect on LinkedIn](https://www.linkedin.com/in/samir-sadaf-238352314/)
+<br/>
 
-## Featured projects
+[![Projects](https://img.shields.io/badge/View_Projects-17686F?style=for-the-badge&logo=github&logoColor=white)](#-selected-work)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/samir-sadaf-238352314/)
+[![Codeforces](https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white)](https://codeforces.com/profile/samirsadaf_25)
+[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/samirsadaf25/)
+
+</div>
+
+---
+
+## 👋 About Me
+
+I'm a **C# and ASP.NET Core developer** and a **DevSkill intern** contributing to **Biddakool**, a SaaS platform for school and college management.
+
+Self-taught, with a business background. I started with **C and C++ problem solving in 2023**, then moved on to building web applications with **React** and **.NET**.
+
+> 🌱 **Currently learning:** AWS and agentic engineering
+
+---
+
+## 🚀 Selected Work
 
 <table width="100%">
   <tr>
-    <td>
-      <h3>Male Fashion</h3>
-      <p>My DevSkill capstone, a men's apparel store with a customer storefront and an admin dashboard for catalog, inventory, and order management.</p>
-      <p><code>C#</code> <code>ASP.NET Core MVC</code> <code>EF Core</code> <code>SQL Server</code></p>
+    <td width="50%" valign="top">
+      <h3>🛍️ Male Fashion</h3>
+      <sub><b>DevSkill capstone</b></sub>
+      <p>A men's apparel store with a customer storefront and an admin dashboard for catalog, inventory, and order management.</p>
+      <p>
+        <img src="https://img.shields.io/badge/C%23-4B3F8C?style=flat-square&logo=csharp&logoColor=white" />
+        <img src="https://img.shields.io/badge/ASP.NET_Core_MVC-4B3F8C?style=flat-square&logo=dotnet&logoColor=white" />
+        <img src="https://img.shields.io/badge/EF_Core-4B3F8C?style=flat-square" />
+        <img src="https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white" />
+      </p>
       <ul>
-        <li>Split the app into four Clean Architecture layers and used CQRS commands and queries for application workflows.</li>
-        <li>Wrote NUnit tests for product, category, and storefront logic and configured Docker Compose for the app and database.</li>
+        <li>Split the app into <b>four Clean Architecture layers</b> and used <b>CQRS</b> commands and queries for application workflows.</li>
+        <li>Wrote <b>NUnit</b> tests for product, category, and storefront logic and configured <b>Docker Compose</b> for the app and database.</li>
       </ul>
-      <p><a href="https://github.com/Samir-Sadaf25/MaleFashion-ecommerce">Source code</a> &nbsp;·&nbsp; <a href="https://github.com/Samir-Sadaf25/MaleFashion-ecommerce/tree/main/tests/MaleFashion.Application.UnitTests">Unit tests</a></p>
+      <p>
+        <a href="https://github.com/Samir-Sadaf25/MaleFashion-ecommerce">📦 Source code</a> &nbsp;·&nbsp;
+        <a href="https://github.com/Samir-Sadaf25/MaleFashion-ecommerce/tree/main/tests/MaleFashion.Application.UnitTests">🧪 Unit tests</a>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>📦 Duronto Courier</h3>
+      <sub><b>Programming Hero project</b></sub>
+      <p>The React frontend I built for a parcel delivery platform.</p>
+      <p>
+        <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
+        <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" />
+        <img src="https://img.shields.io/badge/Tailwind_CSS-0F172A?style=flat-square&logo=tailwindcss&logoColor=38BDF8" />
+        <img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black" />
+      </p>
+      <ul>
+        <li>Built <b>parcel booking</b> with fee estimates and an interactive <b>district coverage map</b>.</li>
+        <li>Created <b>customer, rider, and admin dashboards</b>, including a parcel assignment view that filters riders by the recipient's region.</li>
+      </ul>
+      <p>
+        <a href="https://github.com/Samir-Sadaf25/Duronto-Courier">📦 Frontend source code</a> &nbsp;·&nbsp;
+        <a href="https://github.com/Samir-Sadaf25/Duronto-Courier/blob/main/src/Routes/Routes.jsx">🧭 App routes</a>
+      </p>
     </td>
   </tr>
 </table>
 
+---
+
+## 🛠️ Toolbox
+
 <table width="100%">
   <tr>
+    <td width="22%"><b>💬 Languages</b></td>
     <td>
-      <h3>Duronto Courier</h3>
-      <p>The React frontend I built for a parcel delivery platform during Programming Hero.</p>
-      <p><code>React</code> <code>Vite</code> <code>Tailwind CSS</code> <code>Firebase</code></p>
-      <ul>
-        <li>Built parcel booking with fee estimates and an interactive district coverage map.</li>
-        <li>Created customer, rider, and admin dashboards, including a parcel assignment view that filters riders by the recipient's region.</li>
-      </ul>
-      <p><a href="https://github.com/Samir-Sadaf25/Duronto-Courier">Frontend source code</a> &nbsp;·&nbsp; <a href="https://github.com/Samir-Sadaf25/Duronto-Courier/blob/main/src/Routes/Routes.jsx">App routes</a></p>
+      <img src="https://img.shields.io/badge/C%23-4B3F8C?style=for-the-badge&logo=csharp&logoColor=white" />
+      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
+      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
+      <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" />
+      <img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black" />
+    </td>
+  </tr>
+  <tr>
+    <td><b>⚙️ Backend</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" />
+      <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
+      <img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white" />
+      <br/>
+      <sub>ASP.NET Core MVC and Web API · Entity Framework Core</sub>
+    </td>
+  </tr>
+  <tr>
+    <td><b>🎨 Frontend</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
+      <img src="https://img.shields.io/badge/Tailwind_CSS-0F172A?style=for-the-badge&logo=tailwindcss&logoColor=38BDF8" />
+      <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white" />
+      <img src="https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
+      <img src="https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
+    </td>
+  </tr>
+  <tr>
+    <td><b>🗄️ Databases</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" />
+      <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
+      <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" />
+    </td>
+  </tr>
+  <tr>
+    <td><b>☁️ Cloud &amp; DevOps</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
+      <img src="https://img.shields.io/badge/Docker_Compose-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
+    </td>
+  </tr>
+  <tr>
+    <td><b>🧰 Tools &amp; Practices</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+      <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+      <img src="https://img.shields.io/badge/NUnit-17686F?style=for-the-badge" />
+      <img src="https://img.shields.io/badge/Serilog-4B3F8C?style=for-the-badge" />
+      <br/>
+      <sub>GitFlow · SOLID design fundamentals · CQRS with Cortex.Mediator</sub>
+    </td>
+  </tr>
+  <tr>
+    <td><b>🌱 Learning</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge" />
+      <img src="https://img.shields.io/badge/Agentic_Engineering-17686F?style=for-the-badge" />
     </td>
   </tr>
 </table>
 
-## Tech stack
+---
 
-| Area | Technologies |
-| :--- | :--- |
-| **Languages** | ![C#](https://img.shields.io/badge/C%23-4B3F8C?style=flat-square) ![JavaScript](https://img.shields.io/badge/JavaScript-26334B?style=flat-square&logo=javascript&logoColor=F7DF1E) ![TypeScript](https://img.shields.io/badge/TypeScript-26334B?style=flat-square&logo=typescript&logoColor=92C6FA) · C, C++ |
-| **Backend** | ![.NET](https://img.shields.io/badge/.NET-4B3F8C?style=flat-square&logo=dotnet&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-26334B?style=flat-square&logo=nodedotjs&logoColor=9CD678) · ASP.NET Core MVC and Web API, Entity Framework Core, Express.js |
-| **Frontend** | ![React](https://img.shields.io/badge/React-26334B?style=flat-square&logo=react&logoColor=61DAFB) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-26334B?style=flat-square&logo=tailwindcss&logoColor=87E3EA) · HTML, CSS, Bootstrap |
-| **Databases** | SQL Server · ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-26334B?style=flat-square&logo=postgresql&logoColor=92C6FA) ![MongoDB](https://img.shields.io/badge/MongoDB-26334B?style=flat-square&logo=mongodb&logoColor=83E3A0) |
-| **Cloud and DevOps** | ![Docker](https://img.shields.io/badge/Docker-26334B?style=flat-square&logo=docker&logoColor=8DD2FF) · Docker Compose |
-| **Tools and practices** | ![Git](https://img.shields.io/badge/Git-26334B?style=flat-square&logo=git&logoColor=FFA78B) · GitHub, GitFlow, NUnit, Serilog, software design fundamentals (SOLID), CQRS with Cortex.Mediator |
-| **Currently learning** | AWS and agentic engineering |
+## 🧩 Problem Solving
 
-I recently took Learn With Hasin Hayder's [Mastering Agentic Coding](https://lwhh.org/courses/mastering-agentic-coding).
+<div align="center">
 
-## Competitive programming
+### 400+ problems solved across online judges
 
-**400+ problems solved across online judges.** My C and C++ practice includes graph traversal, shortest paths, and dynamic programming. I use it to work through edge cases and compare the cost of different approaches.
+</div>
 
-[![Codeforces profile](https://img.shields.io/badge/Codeforces-17686F?style=flat-square&logo=codeforces&logoColor=white)](https://codeforces.com/profile/samirsadaf_25)
-[![LeetCode profile](https://img.shields.io/badge/LeetCode-17686F?style=flat-square&logo=leetcode&logoColor=white)](https://leetcode.com/u/samirsadaf25/)
-· [Browse my C and C++ solutions](https://github.com/Samir-Sadaf25/CSE-Fundamentals-with-Phitron)
+My C and C++ practice covers **graph traversal**, **shortest paths**, and **dynamic programming**. I use it to work through edge cases and compare the cost of different approaches.
 
-## Course certificates
+[![Codeforces](https://img.shields.io/badge/Codeforces-17686F?style=for-the-badge&logo=codeforces&logoColor=white)](https://codeforces.com/profile/samirsadaf_25)
+[![LeetCode](https://img.shields.io/badge/LeetCode-17686F?style=for-the-badge&logo=leetcode&logoColor=white)](https://leetcode.com/u/samirsadaf25/)
+[![Solutions](https://img.shields.io/badge/C_and_C++_Solutions-17686F?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Samir-Sadaf25/CSE-Fundamentals-with-Phitron)
 
-| Course | Issuer |
-| :--- | :--- |
-| [**Full Stack ASP.NET Core MVC Web Development**](https://devskill.com/certificate/959/sdaonh0xexv?referralCode=SIFD019604) | `DevSkill` |
-| [**Professional Programming with C#**](https://devskill.com/certificate/922/eikjielp?referralCode=SIFD019604) | `DevSkill` |
-| [**Complete Web Development Course**](https://drive.google.com/file/d/1N9LEEUwQrfFVUhmRgX4jKTSYkWTCRd6U/view?usp=sharing) | `Programming Hero` |
+---
+
+## 🎓 Learning &amp; Certifications
+
+| 📜 Course | 🏫 Issuer | 🔗 Credential |
+| :--- | :---: | :---: |
+| **Full Stack ASP.NET Core MVC Web Development** | `DevSkill` | [View certificate](https://devskill.com/certificate/959/sdaonh0xexv?referralCode=SIFD019604) |
+| **Professional Programming with C#** | `DevSkill` | [View certificate](https://devskill.com/certificate/922/eikjielp?referralCode=SIFD019604) |
+| **Complete Web Development Course** | `Programming Hero` | [View certificate](https://drive.google.com/file/d/1N9LEEUwQrfFVUhmRgX4jKTSYkWTCRd6U/view?usp=sharing) |
+
+🤖 Recently completed Learn With Hasin Hayder's [**Mastering Agentic Coding**](https://lwhh.org/courses/mastering-agentic-coding).
+
+---
+
+## 📊 GitHub Stats
+
+<div align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=Samir-Sadaf25&show_icons=true&hide_border=true&bg_color=0D1117&title_color=17686F&icon_color=4B3F8C&text_color=C9D1D9" alt="GitHub stats" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Samir-Sadaf25&layout=compact&hide_border=true&bg_color=0D1117&title_color=17686F&text_color=C9D1D9" alt="Top languages" />
+
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:4B3F8C,100:17686F&height=100&section=footer" width="100%" alt="footer" />
