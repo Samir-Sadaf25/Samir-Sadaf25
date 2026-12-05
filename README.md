@@ -1,13 +1,11 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:17686F,100:4B3F8C&height=190&section=header&text=Samir%20Sadaf&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=C%23%20%26%20ASP.NET%20Core%20Developer&descSize=20&descAlignY=60" alt="Samir Sadaf banner" />
-
-<a href="https://github.com/Samir-Sadaf25/MaleFashion-ecommerce"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=17686F&center=true&vCenter=true&width=620&lines=DevSkill+intern+on+Biddakool+(School+%26+College+SaaS);Clean+Architecture+%C2%B7+CQRS+%C2%B7+EF+Core;Self-taught+developer+with+a+business+background" alt="Typing intro" /></a>
+<img src="./assets/profile-banner.svg" width="100%" alt="Samir Sadaf · Self-taught software engineer focused on the .NET stack" />
 
 <br/>
 
-[![Projects](https://img.shields.io/badge/View_Projects-17686F?style=for-the-badge&logo=github&logoColor=white)](#-selected-work)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/samir-sadaf-238352314/)
+[![Projects](https://img.shields.io/badge/View_Projects-17686F?style=for-the-badge&logo=github&logoColor=white)](#selected-work)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sadaf-hossain-bhuiyan-238352314)
 [![Codeforces](https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white)](https://codeforces.com/profile/samirsadaf_25)
 [![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/samirsadaf25/)
 
@@ -17,15 +15,13 @@
 
 ## 👋 About Me
 
-I'm a **C# and ASP.NET Core developer** and a **DevSkill intern** contributing to **Biddakool**, a SaaS platform for school and college management.
+I'm a **self-taught software engineer focused on the .NET stack**. I build web applications and APIs with C#, ASP.NET Core, and Entity Framework Core. I focus on keeping business logic testable and separating it from the web and data layers.
 
-Self-taught, with a business background. I started with **C and C++ problem solving in 2023**, then moved on to building web applications with **React** and **.NET**.
-
-> 🌱 **Currently learning:** AWS and agentic engineering
+I'm currently interning at **DevSkill**, where I contribute to **Biddakool**, a SaaS platform for school and college management.
 
 ---
 
-## 🚀 Selected Work
+## Selected Work
 
 <table width="100%">
   <tr>
@@ -92,7 +88,9 @@ Self-taught, with a business background. I started with **C and C++ problem solv
       <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
       <img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white" />
       <br/>
-      <sub>ASP.NET Core MVC and Web API · Entity Framework Core</sub>
+      <img src="https://img.shields.io/badge/ASP.NET_Core_MVC-4B3F8C?style=for-the-badge&amp;logo=dotnet&amp;logoColor=white" alt="ASP.NET Core MVC" />
+      <img src="https://img.shields.io/badge/ASP.NET_Core_Web_API-17686F?style=for-the-badge" alt="ASP.NET Core Web API" />
+      <img src="https://img.shields.io/badge/Entity_Framework_Core-4B3F8C?style=for-the-badge" alt="Entity Framework Core" />
     </td>
   </tr>
   <tr>
@@ -128,7 +126,10 @@ Self-taught, with a business background. I started with **C and C++ problem solv
       <img src="https://img.shields.io/badge/NUnit-17686F?style=for-the-badge" />
       <img src="https://img.shields.io/badge/Serilog-4B3F8C?style=for-the-badge" />
       <br/>
-      <sub>GitFlow · SOLID design fundamentals · CQRS with Cortex.Mediator</sub>
+      <img src="https://img.shields.io/badge/GitFlow-26334B?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="GitFlow" />
+      <img src="https://img.shields.io/badge/Postman-CC4B18?style=for-the-badge&amp;logo=postman&amp;logoColor=white" alt="Postman" />
+      <br/>
+      <sub>SOLID design fundamentals · CQRS with Cortex.Mediator</sub>
     </td>
   </tr>
   <tr>
@@ -166,17 +167,14 @@ My C and C++ practice covers **graph traversal**, **shortest paths**, and **dyna
 | **Professional Programming with C#** | `DevSkill` | [View certificate](https://devskill.com/certificate/922/eikjielp?referralCode=SIFD019604) |
 | **Complete Web Development Course** | `Programming Hero` | [View certificate](https://drive.google.com/file/d/1N9LEEUwQrfFVUhmRgX4jKTSYkWTCRd6U/view?usp=sharing) |
 
-🤖 Recently completed Learn With Hasin Hayder's [**Mastering Agentic Coding**](https://lwhh.org/courses/mastering-agentic-coding).
+I’ve started studying agentic engineering with Learn With Hasin Hayder through [**Mastering Agentic Coding**](https://lwhh.org/courses/mastering-agentic-coding).
 
 ---
 
-## 📊 GitHub Stats
+## 📊 GitHub activity
 
-<div align="center">
+| Public repositories | Contributions in the last 12 months |
+| :--- | :--- |
+| **50** | **376** |
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Samir-Sadaf25&show_icons=true&hide_border=true&bg_color=0D1117&title_color=17686F&icon_color=4B3F8C&text_color=C9D1D9" alt="GitHub stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Samir-Sadaf25&layout=compact&hide_border=true&bg_color=0D1117&title_color=17686F&text_color=C9D1D9" alt="Top languages" />
-
-</div>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:4B3F8C,100:17686F&height=100&section=footer" width="100%" alt="footer" />
+Public GitHub figures as of December 5, 2026. [Browse repositories](https://github.com/Samir-Sadaf25?tab=repositories) · [View live contribution activity](https://github.com/Samir-Sadaf25)
